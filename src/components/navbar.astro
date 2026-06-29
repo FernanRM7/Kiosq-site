@@ -74,6 +74,13 @@ const links = [
             Request Demo
           </a>
         </Button>
+
+        <a
+          href="https://kiosq-unified.vercel.app/dashboard"
+          class="flex h-9 items-center justify-center rounded-sm bg-primary px-4 font-sans text-xs font-medium text-primary-foreground uppercase tracking-normal transition-all hover:bg-primary/80 active:translate-y-px"
+        >
+          Empezar
+        </a>
       </div>
     </details>
     <a
@@ -130,16 +137,24 @@ const links = [
       }
     </ul>
 
-    <Button
-      className="h-9 items-center justify-center rounded-none px-4 font-mono
-      text-xs font-medium uppercase tracking-widest lg:inline-flex"
-      variant="default"
-    >
-      <a href="/contact">
-        Request Demo
-      </a>
-    </Button>
+    <div class="flex items-center gap-2">
+      <Button
+        className="h-9 items-center justify-center rounded-none px-4 font-mono
+        text-xs font-medium uppercase tracking-widest lg:inline-flex"
+        variant="default"
+      >
+        <a href="/contact">
+          Request Demo
+        </a>
+      </Button>
 
+      <a
+        href="https://kiosq-unified.vercel.app/dashboard"
+        class="inline-flex h-9 items-center justify-center rounded-none bg-primary px-4 font-mono text-xs font-medium text-primary-foreground uppercase tracking-widest transition-all hover:bg-primary/80 active:translate-y-px"
+      >
+        Empezar
+      </a>
+    </div>
 
   </nav>
 </header>
